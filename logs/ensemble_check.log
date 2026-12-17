@@ -1,0 +1,15 @@
+single models:
+  all 0.7591  clean 0.7304  mmbert-ner-output/20261013-110533-ls01-lr5e-5-ep7-wu10-s43/ema0.99
+  all 0.7512  clean 0.7257  mmbert-ner-output/20261012-213300-ls01-lr5e-5-ep5-wu10-s43/ema0.99
+  all 0.7507  clean 0.7286  mmbert-ner-output/20261012-215356-ls01-fgm1-lr5e-5-ep5-wu10-s43/ema0.99
+  all 0.7459  clean 0.7220  mmbert-ner-output/20261012-193228-fgm1-lr5e-5-ep5-wu10-s43/ema0.99
+  all 0.7449  clean 0.7201  mmbert-ner-output/20261012-201835-lr3e-5-ep5-wu10-s43/ema0.99
+  all 0.7438  clean 0.7148  mmbert-ner-output/20261012-183945-ema-lr5e-5-ep5-wu10-s43/ema0.99
+  all 0.7166  clean 0.7063  mmbert-ner-output/20261012-190447-fgm1-base-s42
+ensembles of the first k models (mean probability), Δ vs mmbert-ner-output/20261013-110533-ls01-lr5e-5-ep7-wu10-s43/ema0.99:
+  k=2  all 0.7663  clean 0.7389   Δ all +0.0072 [+0.0006, +0.0141] P(Δ>0) 0.98   Δ clean +0.0086 [+0.0006, +0.0162] P(Δ>0) 0.98
+  k=3  all 0.7639  clean 0.7382   Δ all +0.0048 [-0.0030, +0.0133] P(Δ>0) 0.87   Δ clean +0.0078 [-0.0018, +0.0168] P(Δ>0) 0.95
+  k=4  all 0.7638  clean 0.7389   Δ all +0.0047 [-0.0055, +0.0151] P(Δ>0) 0.83   Δ clean +0.0086 [-0.0030, +0.0197] P(Δ>0) 0.92
+  k=5  all 0.7650  clean 0.7399   Δ all +0.0058 [-0.0037, +0.0162] P(Δ>0) 0.89   Δ clean +0.0096 [-0.0021, +0.0205] P(Δ>0) 0.95
+  k=6  all 0.7633  clean 0.7374   Δ all +0.0041 [-0.0069, +0.0148] P(Δ>0) 0.79   Δ clean +0.0071 [-0.0051, +0.0188] P(Δ>0) 0.88
+  k=7  all 0.7642  clean 0.7392   Δ all +0.0051 [-0.0056, +0.0158] P(Δ>0) 0.83   Δ clean +0.0089 [-0.0031, +0.0203] P(Δ>0) 0.92

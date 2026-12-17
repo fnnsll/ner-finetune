@@ -1,0 +1,2 @@
+ref-s42      unseen: P 0.684 R 0.673 F1 0.679  seen 1-4x: P 0.733 R 0.713 F1 0.722  seen 5+x: P 0.799 R 0.727 F1 0.762
+taptft-s42   unseen: P 0.678 R 0.668 F1 0.673  seen 1-4x: P 0.716 R 0.731 F1 0.723  seen 5+x: P 0.793 R 0.751 F1 0.771

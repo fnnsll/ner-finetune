@@ -1,0 +1,2 @@
+ref-s43      unseen: P 0.685 R 0.694 F1 0.689  seen 1-4x: P 0.731 R 0.765 F1 0.747  seen 5+x: P 0.802 R 0.769 F1 0.785
+fgm1-s43     unseen: P 0.718 R 0.692 F1 0.705  seen 1-4x: P 0.745 R 0.725 F1 0.735  seen 5+x: P 0.803 R 0.746 F1 0.774

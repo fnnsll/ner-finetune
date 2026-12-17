@@ -1,0 +1,27 @@
+=== 1. label convention, train portion (full docs) ===
+first mentions tagged: 0.99 (n=23919)   repeats tagged: 0.40 (n=16933)
+repeats by type:      PER 0.48 (n=2630)  ORG 0.35 (n=9682)  LOC 0.45 (n=4621)
+repeats by language:  en 0.40 (n=7313)  other 0.40 (n=9620)
+repeats by index:     #2 0.42 (n=8159)  #3 0.40 (n=3961)  #4 0.36 (n=2239)  #5 0.36 (n=2574) (#5 = 5th+)
+repeats by distance:  1-20 words 0.38 (n=1978)  21-60 words 0.38 (n=5302)  61-120 words 0.40 (n=4566)  121-10000 words 0.42 (n=5087)
+repeats by len:       1 word 0.40 (n=10842)  2+ words 0.39 (n=6091)
+short forms (last word of earlier multi-word entity): 0.10 (n=10996)
+per-doc consistency (docs with >=2 repeats, n=2520): all tagged 0.26  none tagged 0.36  mixed 0.38   (independent coin at p=0.40 would give mixed ~0.48+ )
+
+=== mmbert-ner-output/20261012-112008-nodedup-lr5e-5-ep5-wu10-s43 ===
+2. repeats in scored text (gold tagged? x predicted exactly?):
+  gold tagged  : predicted  256  not predicted  362
+  gold untagged: predicted  209  not predicted  807
+3. simulated repeat policy on this model's predictions (F1):
+  as-is  all 0.7415  clean 0.7121
+  tag    all 0.7014  clean 0.6865  Δ all -0.0401  Δ clean -0.0257
+  untag  all 0.7293  clean 0.7055  Δ all -0.0121  Δ clean -0.0067
+
+=== mmbert-ner-output/20261012-193228-fgm1-lr5e-5-ep5-wu10-s43 ===
+2. repeats in scored text (gold tagged? x predicted exactly?):
+  gold tagged  : predicted  228  not predicted  390
+  gold untagged: predicted  152  not predicted  864
+3. simulated repeat policy on this model's predictions (F1):
+  as-is  all 0.7453  clean 0.7198
+  tag    all 0.7026  clean 0.6889  Δ all -0.0428  Δ clean -0.0309
+  untag  all 0.7301  clean 0.7084  Δ all -0.0153  Δ clean -0.0114

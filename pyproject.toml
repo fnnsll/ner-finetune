@@ -1,0 +1,11 @@
+[project]
+name = "mmbert-ner"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.14.0",
+    "datasets>=5.0.0",
+    "seqeval>=1.2.2",
+    "torch>=2.12.1",
+    "transformers>=5.12.1",
+]

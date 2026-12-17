@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv
+venv/
+
+# OS
+.DS_Store
+
+# Model output
+mmbert-ner-output/
+
+# uv/pyenv interpreter pin
+.python-version
+
+# HuggingFace datasets map() caches
+cache-*.arrow
+
+# Exploratory notebooks (not tracked)
+eda.ipynb
+.ipynb_checkpoints/
+
+# Data and weights are not distributed
+data/
+model/
+*.zip
+

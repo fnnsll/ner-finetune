@@ -1,0 +1,20 @@
+=== eval truncated at 256 tokens ===
+by doc length (subword tokens):
+     0-256   docs  57  gold ents  350  P 0.705  R 0.746  F1 0.725  (en 35%)
+   257-384   docs 251  gold ents 2415  P 0.724  R 0.714  F1 0.719  (en 45%)
+   385-512   docs  24  gold ents  174  P 0.750  R 0.741  F1 0.746  (en 0%)
+   513-10000 docs  11  gold ents   69  P 0.672  R 0.594  F1 0.631  (en 0%)
+by entity start position (token index):
+     0-255   gold ents 3008  P 0.722  R 0.716  F1 0.719
+  overall: P 0.722  R 0.716  F1 0.719
+=== eval truncated at 2048 tokens ===
+by doc length (subword tokens):
+     0-256   docs  57  gold ents  350  P 0.705  R 0.746  F1 0.725  (en 35%)
+   257-384   docs 251  gold ents 2746  P 0.710  R 0.708  F1 0.709  (en 45%)
+   385-512   docs  24  gold ents  266  P 0.727  R 0.722  F1 0.725  (en 0%)
+   513-10000 docs  11  gold ents  126  P 0.512  R 0.492  F1 0.502  (en 0%)
+by entity start position (token index):
+     0-255   gold ents 3016  P 0.714  R 0.716  F1 0.715
+   256-511   gold ents  456  P 0.665  R 0.640  F1 0.653
+   512-10000 gold ents   16  P 0.231  R 0.375  F1 0.286
+  overall: P 0.704  R 0.705  F1 0.704

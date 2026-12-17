@@ -1,0 +1,20 @@
+mmbert-ner-output/20261009-150519
+  offset 0.0: clean F1 0.7022  all F1 0.7162
+  best +0.2 (tuned on all clean): clean F1 0.7066  all F1 0.7198
+  clean F1 by offset: -2.0:0.6829  -1.5:0.6892  -1.0:0.6996  -0.5:0.7016  +0.0:0.7022  +0.5:0.7020  +1.0:0.6928  +1.5:0.6715  +2.0:0.6447
+  cross-fitted gain on held-out half: mean -0.0020  [-0.0147, +0.0057]  P(gain>0) 0.47  chosen offsets median +0.2
+mmbert-ner-output/20261012-103538-dedup-lr5e-5-ep5-wu10
+  offset 0.0: clean F1 0.7164  all F1 0.7179
+  best -1.1 (tuned on all clean): clean F1 0.7256  all F1 0.7244
+  clean F1 by offset: -2.0:0.7135  -1.5:0.7172  -1.0:0.7240  -0.5:0.7222  +0.0:0.7164  +0.5:0.7136  +1.0:0.7114  +1.5:0.7068  +2.0:0.7050
+  cross-fitted gain on held-out half: mean +0.0058  [-0.0057, +0.0121]  P(gain>0) 0.94  chosen offsets median -1.1
+mmbert-ner-output/20261012-105931-dedup-lr5e-5-ep5-wu10-s43
+  offset 0.0: clean F1 0.7219  all F1 0.7240
+  best -0.6 (tuned on all clean): clean F1 0.7240  all F1 0.7248
+  clean F1 by offset: -2.0:0.7127  -1.5:0.7186  -1.0:0.7217  -0.5:0.7221  +0.0:0.7219  +0.5:0.7204  +1.0:0.7153  +1.5:0.7108  +2.0:0.7045
+  cross-fitted gain on held-out half: mean -0.0023  [-0.0160, +0.0026]  P(gain>0) 0.37  chosen offsets median -0.6
+mmbert-ner-output/20261012-112008-nodedup-lr5e-5-ep5-wu10-s43
+  offset 0.0: clean F1 0.7121  all F1 0.7415
+  best -1.1 (tuned on all clean): clean F1 0.7177  all F1 0.7450
+  clean F1 by offset: -2.0:0.7090  -1.5:0.7134  -1.0:0.7173  -0.5:0.7132  +0.0:0.7121  +0.5:0.7079  +1.0:0.7063  +1.5:0.7057  +2.0:0.7022
+  cross-fitted gain on held-out half: mean +0.0008  [-0.0161, +0.0076]  P(gain>0) 0.68  chosen offsets median -0.9

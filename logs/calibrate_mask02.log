@@ -1,0 +1,8 @@
+mmbert-ner-output/20261012-130736-ref-base-s42
+  offset 0.0: clean F1 0.6974  all F1 0.7123
+  best -0.2 (tuned on all clean): clean F1 0.7005  all F1 0.7141
+  cross-fitted gain on held-out half: mean -0.0027  [-0.0119, +0.0036]  P(gain>0) 0.25  chosen offsets median -0.2
+mmbert-ner-output/20261012-132707-mask02-base-s42
+  offset 0.0: clean F1 0.6845  all F1 0.6998
+  best -0.5 (tuned on all clean): clean F1 0.6919  all F1 0.7038
+  cross-fitted gain on held-out half: mean +0.0020  [-0.0137, +0.0118]  P(gain>0) 0.72  chosen offsets median -0.5

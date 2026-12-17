@@ -1,0 +1,2 @@
+eval@256: {'precision': 0.718, 'recall': 0.7144, 'f1': 0.7162}
+eval@512: {'precision': 0.7035, 'recall': 0.7025, 'f1': 0.703}

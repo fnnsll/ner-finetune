@@ -1,0 +1,22 @@
+mmbert-ner-output/20261009-150519  (eval @256)
+  all    F1 0.7162  95% CI [0.6978, 0.7334]
+  clean  F1 0.7022  95% CI [0.6835, 0.7202]
+  leaked F1 0.8114  95% CI [0.7544, 0.8575]
+mmbert-ner-output/20261012-103538-dedup-lr5e-5-ep5-wu10  (eval @256)
+  all    F1 0.7179  95% CI [0.7000, 0.7356]
+  clean  F1 0.7164  95% CI [0.6961, 0.7354]
+  leaked F1 0.7273  95% CI [0.6676, 0.7860]
+  all   Δ vs first +0.0017  95% CI [-0.0123, +0.0151]  P(Δ>0) 0.61
+  clean Δ vs first +0.0142  95% CI [+0.0005, +0.0282]  P(Δ>0) 0.98
+mmbert-ner-output/20261012-105931-dedup-lr5e-5-ep5-wu10-s43  (eval @256)
+  all    F1 0.7240  95% CI [0.7060, 0.7428]
+  clean  F1 0.7219  95% CI [0.7019, 0.7414]
+  leaked F1 0.7383  95% CI [0.6787, 0.7889]
+  all   Δ vs first +0.0078  95% CI [-0.0059, +0.0209]  P(Δ>0) 0.87
+  clean Δ vs first +0.0197  95% CI [+0.0050, +0.0345]  P(Δ>0) 1.00
+mmbert-ner-output/soup-dedup-s42-s43  (eval @256)
+  all    F1 0.7134  95% CI [0.6960, 0.7315]
+  clean  F1 0.7082  95% CI [0.6900, 0.7273]
+  leaked F1 0.7481  95% CI [0.6925, 0.7957]
+  all   Δ vs first -0.0028  95% CI [-0.0160, +0.0109]  P(Δ>0) 0.34
+  clean Δ vs first +0.0060  95% CI [-0.0084, +0.0208]  P(Δ>0) 0.79

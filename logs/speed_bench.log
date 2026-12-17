@@ -1,0 +1,6 @@
+eager pad0   gbl=0 L=512 | step median 1775 ms (min 1140, max 1828) | wall/step 1682 ms | gpu busy mean 95% | peak 7.8 GB
+eager pad64  gbl=0 L=512 | step median 1781 ms (min 1224, max 1820) | wall/step 1722 ms | gpu busy mean 96% | peak 7.8 GB
+eager pad0   gbl=1 L=512 | step median 948 ms (min 807, max 1241) | wall/step 1099 ms | gpu busy mean 93% | peak 7.8 GB
+eager pad64  gbl=1 L=512 | step median 1025 ms (min 996, max 1429) | wall/step 1222 ms | gpu busy mean 93% | peak 7.8 GB
+sdpa  pad0   gbl=0 L=512 | step median 1457 ms (min 1031, max 1518) | wall/step 1399 ms | gpu busy mean 95% | peak 5.1 GB
+sdpa  pad0   gbl=1 L=512 | step median 835 ms (min 719, max 1061) | wall/step 964 ms | gpu busy mean 92% | peak 5.1 GB

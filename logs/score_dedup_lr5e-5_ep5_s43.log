@@ -1,0 +1,15 @@
+validation docs: all 343, clean 293, leaked 50
+mmbert-ner-output/20261009-150519  (eval @256)
+  all    F1 0.7162  95% CI [0.6978, 0.7334]
+  clean  F1 0.7022  95% CI [0.6835, 0.7202]
+  leaked F1 0.8114  95% CI [0.7544, 0.8575]
+mmbert-ner-output/20261012-103538-dedup-lr5e-5-ep5-wu10  (eval @256)
+  all    F1 0.7179  95% CI [0.7000, 0.7356]
+  clean  F1 0.7164  95% CI [0.6961, 0.7354]
+  leaked F1 0.7273  95% CI [0.6676, 0.7860]
+  clean Δ vs baseline +0.0142  95% CI [-0.0006, +0.0303]  P(Δ>0) 0.97
+mmbert-ner-output/20261012-105931-dedup-lr5e-5-ep5-wu10-s43  (eval @256)
+  all    F1 0.7240  95% CI [0.7054, 0.7427]
+  clean  F1 0.7219  95% CI [0.7026, 0.7418]
+  leaked F1 0.7383  95% CI [0.6787, 0.7907]
+  clean Δ vs baseline +0.0197  95% CI [+0.0051, +0.0350]  P(Δ>0) 1.00

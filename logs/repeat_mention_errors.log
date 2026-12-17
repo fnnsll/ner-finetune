@@ -1,0 +1,20 @@
+== 20261009-150519
+FP pos   0-255   n= 872  repeat-of-earlier-gold 25%
+FP pos 256-511   n= 161  repeat-of-earlier-gold 31%
+FP pos 512-10000 n=  15  repeat-of-earlier-gold 0%
+FN pos   0-255   n= 872  repeat-of-earlier-gold 41%
+FN pos 256-511   n= 165  repeat-of-earlier-gold 56%
+FN pos 512-10000 n=   9  repeat-of-earlier-gold 33%
+TP pos   0-255   n=2144  repeat-of-earlier-gold 7%
+TP pos 256-511   n= 291  repeat-of-earlier-gold 12%
+TP pos 512-10000 n=   7  repeat-of-earlier-gold 0%
+== 20261009-172256-len512
+FP pos   0-255   n= 867  repeat-of-earlier-gold 23%
+FP pos 256-511   n= 147  repeat-of-earlier-gold 27%
+FP pos 512-10000 n=  20  repeat-of-earlier-gold 0%
+FN pos   0-255   n= 856  repeat-of-earlier-gold 41%
+FN pos 256-511   n= 164  repeat-of-earlier-gold 57%
+FN pos 512-10000 n=  10  repeat-of-earlier-gold 20%
+TP pos   0-255   n=2160  repeat-of-earlier-gold 7%
+TP pos 256-511   n= 292  repeat-of-earlier-gold 12%
+TP pos 512-10000 n=   6  repeat-of-earlier-gold 17%

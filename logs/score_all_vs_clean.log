@@ -1,0 +1,10 @@
+mmbert-ner-output/20261009-150519  (eval @256)
+mmbert-ner-output/20261012-103538-dedup-lr5e-5-ep5-wu10  (eval @256)
+  all   Δ vs first +0.0017  95% CI [-0.0123, +0.0151]  P(Δ>0) 0.61
+  clean Δ vs first +0.0142  95% CI [+0.0005, +0.0282]  P(Δ>0) 0.98
+mmbert-ner-output/20261012-105931-dedup-lr5e-5-ep5-wu10-s43  (eval @256)
+  all   Δ vs first +0.0078  95% CI [-0.0059, +0.0209]  P(Δ>0) 0.87
+  clean Δ vs first +0.0197  95% CI [+0.0050, +0.0345]  P(Δ>0) 1.00
+mmbert-ner-output/20261012-112008-nodedup-lr5e-5-ep5-wu10-s43  (eval @256)
+  all   Δ vs first +0.0253  95% CI [+0.0111, +0.0395]  P(Δ>0) 1.00
+  clean Δ vs first +0.0099  95% CI [-0.0041, +0.0241]  P(Δ>0) 0.91
